@@ -562,7 +562,7 @@ class _RunAgainButtonState extends State<_RunAgainButton> {
               _setBusy();
               widget.onTap().whenComplete(_setReady);
             },
-            child: const Row(
+            child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text('Run', style: TextStyle(color: Colors.white)),
